@@ -23,8 +23,8 @@ sudo make install
 ```
 
 ### Test
-- play `espeak-ng -v tha --stdout "ปลา" | paplay`
-- save .wav `espeak-ng -v tha --stdout "คน" -w คน.wav`
+- play `espeak-ng -v th --stdout "ปลา" | paplay`
+- save .wav `espeak-ng -v th --stdout "คน" -w คน.wav`
 
 
 ## Rebuild
