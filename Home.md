@@ -18,13 +18,14 @@ sudo make LIBDIR=/usr/lib/x86_64-linux-gnu install
 ## Build Thai
 ```
 make phsource/phonemes.stamp
-make tha
+make th
 sudo make install
 ```
 
 ### Test
 - play `espeak-ng -v th --stdout "ปลา" | paplay`
 - save .wav `espeak-ng -v th --stdout "คน" -w คน.wav`
+- ipa `espeak-ng -q -v th --ipa "คน"`
 
 
 ## Rebuild
