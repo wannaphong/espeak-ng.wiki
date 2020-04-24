@@ -32,6 +32,6 @@ sudo make install
 sudo rm -rf /usr/share/espeak-ng-data
 make clean
 make phsource/phonemes.stamp
-make tha
+make th
 sudo make install
 ```
